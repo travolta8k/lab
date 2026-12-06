@@ -17,7 +17,7 @@ jobs:
 
       - name: Generate user subscription files
         run: |
-          users=("Abji" "Brother.sh" "D.k.f" "D.k.f33" "D.k.f5" "D.karm" "D.Mitra" "Farid" "Foad_m" "Hosein" "Hosein2" "Karami" "Mitra+Mahin" "Peyman" "Rahmani" "Rohamfc" "Sheibani" "mother_sheida")
+          users=("Abji" "Brother.sh" "D.k.f" "D.k.f33" "D.k.f5" "D.k.f6" "D.karm" "D.Mitra" "Farid" "Foad_m" "Hosein" "Hosein2" "Karami" "Mitra+Mahin" "Peyman" "Rahmani" "Rohamfc" "Sheibani" "mother_sheida")
 
           for user in "${users[@]}"; do
             cp servers.txt "$user"
